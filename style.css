@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body */
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    padding: 20px 40px;
+    color: rgb(132, 11, 70);
+}
+
+/* Inline display */
+.logo,
+.nav-links,
+.nav-links li,
+.user-name {
+    display: inline-block;
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Nav links */
+.nav-links {
+    margin-left: 35%;
+}
+
+.nav-links li {
+    list-style: none;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(113, 9, 63);
+    font-size: 18px;
+    font-weight: bold;
+   
+}
+
+/* Username */
+.user-name {
+    float: right;
+    font-size: 18px;
+    margin-top: 5px;
+    font-weight: bold;
+    margin-left: 100px;
+}
+
+/* Hero Section */
+.hero-section {
+    width: 100%;
+    height: 90vh;
+    padding: 5vh 5vw;
+}
+
+/* Left and Right Div */
+.left-div,
+.right-div {
+    display: inline-block;
+    width: 45%;
+    vertical-align: middle;
+       margin-right: 50px;
+}
+
+/* Left Section */
+.left-div {
+    width: 45%;
+}
+
+.left-div h1 {
+    font-size: 50px;
+    color: #fd0dad;
+    margin-bottom: 20px;
+}
+
+.left-div p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+/* Button */
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    background-color: #fd0dad;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #980861;
+}
+
+/* Right Section */
+.right-div {
+    width: 45%;
+}
+
+.right-div img {
+    width: 100%;
+    height: 70vh;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* DESKTOP DEVICES */
+@media (min-width: 1024px) {
+
+    .navbar {
+        padding: 20px 40px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        margin-left: 30%;
+    }
+
+    .nav-links a {
+        font-size: 18px;
+    }
+
+    .user-name {
+        font-size: 18px;
+    }
+
+    .hero-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .left-div,
+    .right-div {
+        width: 45%;
+    }
+
+    .left-div h1 {
+        font-size: 50px;
+    }
+
+    .left-div p {
+        font-size: 20px;
+    }
+
+    .right-div img {
+        height: 70vh;
+    }
+}
+
+/* TABLET DEVICES */
+@media (max-width: 768px) {
+
+    .navbar {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .logo,
+    .nav-links,
+    .user-name {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .nav-links {
+        margin-left: 0;
+    }
+
+    .nav-links li {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .user-name {
+        float: none;
+        margin-left: 0;
+    }
+
+    .hero-section {
+        height: auto;
+        text-align: center;
+    }
+
+    .left-div,
+    .right-div {
+        display: block;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .left-div h1 {
+        font-size: 38px;
+    }
+
+    .left-div p {
+        font-size: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .right-div img {
+        height: auto;
+    }
+}
+
+/* MOBILE DEVICES */
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    .user-name {
+        font-size: 16px;
+    }
+
+    .left-div h1 {
+        font-size: 30px;
+    }
+
+    .left-div p {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+}
